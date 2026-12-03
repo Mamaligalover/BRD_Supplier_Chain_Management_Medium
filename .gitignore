@@ -1,0 +1,8 @@
+.venv
+.venv.nosync/
+node_modules.nosync/
+data/bronze/ data/silver/ data/gold/ data/quarantine/
+
+__pycache__/
+.env
+web/dist/
