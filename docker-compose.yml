@@ -1,0 +1,16 @@
+ services:
+   neo4j:
+     image: neo4j:5-community
+     container_name: control-tower-neo4j
+     ports:
+      - "7474:7474"
+      - "7687:7687"
+     environment:
+       NEO4J_AUTH: neo4j/${NEO4J_PASSWORD}
+     volumes:
+       - control-tower-neo4j-data:/data
+     restart: unless-stopped
+
+ volumes:
+   control-tower-neo4j-data:
+
