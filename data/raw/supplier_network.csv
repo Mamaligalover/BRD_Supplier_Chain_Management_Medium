@@ -1,0 +1,50 @@
+TIER1_SUPPLIER_ID,TIER2_SUPPLIER_ID,COMPONENT_SUPPLIED
+SUP-001,SUP-029,PCB assemblies
+SUP-002,SUP-028,Bearings
+SUP-002,SUP-031,PCB assemblies
+SUP-002,SUP-033,Wiring harness sub-assemblies
+SUP-003,SUP-028,Fasteners
+SUP-003,SUP-030,PCB assemblies
+SUP-004,SUP-029,Bearings
+SUP-004,SUP-031,Wiring harness sub-assemblies
+SUP-005,SUP-033,Bearings
+SUP-006,SUP-026,Bearings
+SUP-006,SUP-027,Machined brackets
+SUP-006,SUP-034,Bearings
+SUP-007,SUP-031,PCB assemblies
+SUP-007,SUP-034,Fasteners
+SUP-007,SUP-039,Bearings
+SUP-008,SUP-027,Bearings
+SUP-009,SUP-028,Sensors
+SUP-010,SUP-029,Composite layups
+SUP-010,SUP-033,Hydraulic seals
+SUP-011,SUP-026,Wiring harness sub-assemblies
+SUP-011,SUP-040,Composite layups
+SUP-012,SUP-032,Wiring harness sub-assemblies
+SUP-013,SUP-032,Hydraulic seals
+SUP-014,SUP-034,Fasteners
+SUP-014,SUP-040,Titanium forgings
+SUP-015,SUP-030,Hydraulic seals
+SUP-015,SUP-031,Castings
+SUP-016,SUP-037,Composite layups
+SUP-016,SUP-038,PCB assemblies
+SUP-017,SUP-034,Machined brackets
+SUP-017,SUP-036,Castings
+SUP-017,SUP-037,Bearings
+SUP-018,SUP-028,Bearings
+SUP-018,SUP-029,PCB assemblies
+SUP-019,SUP-026,PCB assemblies
+SUP-019,SUP-029,Sensors
+SUP-020,SUP-026,Wiring harness sub-assemblies
+SUP-020,SUP-034,Sensors
+SUP-020,SUP-037,Hydraulic seals
+SUP-021,SUP-026,Titanium forgings
+SUP-021,SUP-031,Composite layups
+SUP-021,SUP-035,PCB assemblies
+SUP-022,SUP-031,Wiring harness sub-assemblies
+SUP-022,SUP-034,Composite layups
+SUP-023,SUP-026,Hydraulic seals
+SUP-023,SUP-028,Titanium forgings
+SUP-023,SUP-034,Castings
+SUP-024,SUP-039,Sensors
+SUP-025,SUP-031,Hydraulic seals

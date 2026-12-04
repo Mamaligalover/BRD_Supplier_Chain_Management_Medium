@@ -1,0 +1,299 @@
+RISK_EVENT_ID,SUPPLIER_ID,EVENT_TYPE,SEVERITY,EVENT_DATE,DESCRIPTION
+RE-0001,SUP-028,GEOPOLITICAL,LOW,2025-12-06,New export restriction affecting raw material
+RE-0002,SUP-028,QUALITY,MEDIUM,2025-12-09,Batch failed incoming inspection
+RE-0003,SUP-022,DELIVERY,Sev-2,2025-12-10,Capacity constraint delaying deliveries
+RE-0004,SUP-001,CYBER,LOW,2025-12-13,Ransomware incident disrupted ERP
+RE-0005,SUP-031,CYBER,MEDIUM,2025-12-15,Phishing breach reported by supplier
+RE-0006,SUP-037,CAPACITY,MEDIUM,2025-12-17,Key production line down for maintenance
+RE-0007,SUP-010,CYBER,MEDIUM,2025-12-18,Ransomware incident disrupted ERP
+RE-0008,SUP-013,DELIVERY,LOW,2025-12-18,Repeated missed ship dates on open orders
+RE-0009,SUP-034,GEOPOLITICAL,low,2025-12-18,Regional instability near main plant
+RE-0010,SUP-015,DELIVERY,Med,2025-12-19,Capacity constraint delaying deliveries
+RE-0011,SUP-019,GEOPOLITICAL,Sev-2,2025-12-19,New export restriction affecting raw material
+RE-0012,SUP-024,FINANCIAL,LOW,2025-12-19,Late payments to own sub-suppliers reported
+RE-0013,SUP-003,CAPACITY,MEDIUM,2025-12-20,Key production line down for maintenance
+RE-0014,SUP-003,GEOPOLITICAL,CRITICAL,2025-12-21,New export restriction affecting raw material
+RE-0015,SUP-012,QUALITY,crit,2025-12-22,Customer escape: non-conforming part found in assembly
+RE-0016,SUP-012,CAPACITY,MEDIUM,2025-12-22,Key production line down for maintenance
+RE-0017,SUP-021,FINANCIAL,LOW,2025-12-22,Late payments to own sub-suppliers reported
+RE-0018,SUP-031,GEOPOLITICAL,CRITICAL,2025-12-22,New export restriction affecting raw material
+RE-0019,SUP-005,CAPACITY,Med,2025-12-23,Key production line down for maintenance
+RE-0020,SUP-019,QUALITY,CRITICAL,2025-12-23,Batch failed incoming inspection
+RE-0021,SUP-022,GEOPOLITICAL,LOW,2025-12-23,Regional instability near main plant
+RE-0022,SUP-007,FINANCIAL,MEDIUM,2025-12-25,Late payments to own sub-suppliers reported
+RE-0023,SUP-034,FINANCIAL,MEDIUM,2025-12-26,Late payments to own sub-suppliers reported
+RE-0024,SUP-022,CAPACITY,MEDIUM,2026-01-01,Loss of skilled labour at main site
+RE-0025,SUP-034,FINANCIAL,MEDIUM,2026-01-02,Late payments to own sub-suppliers reported
+RE-0026,SUP-037,DELIVERY,low,2026-01-02,Repeated missed ship dates on open orders
+RE-0027,SUP-003,QUALITY,CRITICAL,2026-01-03,Customer escape: non-conforming part found in assembly
+RE-0028,SUP-012,FINANCIAL,MEDIUM,2026-01-03,Late payments to own sub-suppliers reported
+RE-0029,SUP-027,GEOPOLITICAL,Sev-1,2026-01-03,New export restriction affecting raw material
+RE-0030,SUP-028,FINANCIAL,MEDIUM,2026-01-05,Credit rating downgraded by agency
+RE-0031,SUP-031,DELIVERY,MEDIUM,2026-01-06,Repeated missed ship dates on open orders
+RE-0032,SUP-015,FINANCIAL,MEDIUM,2026-01-07,Late payments to own sub-suppliers reported
+RE-0033,SUP-003,GEOPOLITICAL,MEDIUM,2026-01-11,New export restriction affecting raw material
+RE-0034,SUP-018,CAPACITY,LOW,2026-01-11,Loss of skilled labour at main site
+RE-0035,SUP-010,DELIVERY,MEDIUM,2026-01-15,Repeated missed ship dates on open orders
+RE-0036,SUP-010,QUALITY,LOW,2026-01-15,Batch failed incoming inspection
+RE-0037,SUP-019,FINANCIAL,MEDIUM,2026-01-15,Late payments to own sub-suppliers reported
+RE-0038,SUP-007,FINANCIAL,MEDIUM,2026-01-20,Credit rating downgraded by agency
+RE-0039,SUP-037,CYBER,MEDIUM,2026-01-22,Ransomware incident disrupted ERP
+RE-0040,SUP-013,QUALITY,Sev-1,2026-01-23,Customer escape: non-conforming part found in assembly
+RE-0041,SUP-016,GEOPOLITICAL,LOW,2026-01-23,New export restriction affecting raw material
+RE-0042,SUP-031,GEOPOLITICAL,CRITICAL,2026-01-23,Regional instability near main plant
+RE-0043,SUP-012,GEOPOLITICAL,CRITICAL,2026-01-24,Regional instability near main plant
+RE-0044,SUP-028,GEOPOLITICAL,LOW,2026-01-25,Regional instability near main plant
+RE-0045,SUP-019,FINANCIAL,CRITICAL,2026-01-27,Late payments to own sub-suppliers reported
+RE-0046,SUP-029,FINANCIAL,LOW,2026-01-27,Credit rating downgraded by agency
+RE-0047,SUP-005,GEOPOLITICAL,MEDIUM,2026-01-28,New export restriction affecting raw material
+RE-0048,SUP-022,DELIVERY,MEDIUM,2026-02-02,Capacity constraint delaying deliveries
+RE-0049,SUP-034,CYBER,MEDIUM,2026-02-02,Phishing breach reported by supplier
+RE-0050,SUP-015,DELIVERY,MEDIUM,2026-02-03,Repeated missed ship dates on open orders
+RE-0051,SUP-037,GEOPOLITICAL,LOW,2026-02-06,New export restriction affecting raw material
+RE-0052,SUP-034,FINANCIAL,Sev-1,2026-02-07,Late payments to own sub-suppliers reported
+RE-0053,SUP-005,FINANCIAL,Sev-1,2026-02-08,Late payments to own sub-suppliers reported
+RE-0054,SUP-019,GEOPOLITICAL,MEDIUM,2026-02-08,New export restriction affecting raw material
+RE-0055,SUP-010,FINANCIAL,MEDIUM,2026-02-09,Late payments to own sub-suppliers reported
+RE-0056,SUP-003,GEOPOLITICAL,MEDIUM,2026-02-12,Regional instability near main plant
+RE-0057,SUP-012,DELIVERY,CRITICAL,2026-02-12,Capacity constraint delaying deliveries
+RE-0058,SUP-031,GEOPOLITICAL,MEDIUM,2026-02-13,Regional instability near main plant
+RE-0059,SUP-005,CAPACITY,MEDIUM,2026-02-15,Key production line down for maintenance
+RE-0060,SUP-018,FINANCIAL,LOW,2026-02-16,Credit rating downgraded by agency
+RE-0061,SUP-029,FINANCIAL,LOW,2026-02-17,Credit rating downgraded by agency
+RE-0062,SUP-001,CAPACITY,LOW,2026-02-19,Key production line down for maintenance
+RE-0063,SUP-019,CYBER,CRITICAL,2026-02-21,Phishing breach reported by supplier
+RE-0064,SUP-003,FINANCIAL,CRITICAL,2026-02-22,Late payments to own sub-suppliers reported
+RE-0065,SUP-007,FINANCIAL,MEDIUM,2026-02-22,Credit rating downgraded by agency
+RE-0066,SUP-016,FINANCIAL,LOW,2026-02-22,Credit rating downgraded by agency
+RE-0067,SUP-028,QUALITY,MEDIUM,2026-02-22,Customer escape: non-conforming part found in assembly
+RE-0068,SUP-033,GEOPOLITICAL,LOW,2026-02-22,New export restriction affecting raw material
+RE-0069,SUP-037,QUALITY,MEDIUM,2026-02-22,Customer escape: non-conforming part found in assembly
+RE-0070,SUP-012,FINANCIAL,MEDIUM,2026-02-25,Late payments to own sub-suppliers reported
+RE-0071,SUP-031,DELIVERY,CRITICAL,2026-02-25,Repeated missed ship dates on open orders
+RE-0072,SUP-022,FINANCIAL,Sev-2,2026-03-01,Late payments to own sub-suppliers reported
+RE-0073,SUP-037,FINANCIAL,MEDIUM,2026-03-02,Late payments to own sub-suppliers reported
+RE-0074,SUP-007,DELIVERY,MEDIUM,2026-03-03,Capacity constraint delaying deliveries
+RE-0075,SUP-012,CAPACITY,CRITICAL,2026-03-03,Loss of skilled labour at main site
+RE-0076,SUP-038,QUALITY,LOW,2026-03-04,Customer escape: non-conforming part found in assembly
+RE-0077,SUP-012,GEOPOLITICAL,MEDIUM,2026-03-05,New export restriction affecting raw material
+RE-0078,SUP-034,CAPACITY,MEDIUM,2026-03-05,Key production line down for maintenance
+RE-0079,SUP-028,QUALITY,MEDIUM,2026-03-07,Customer escape: non-conforming part found in assembly
+RE-0080,SUP-031,FINANCIAL,CRITICAL,2026-03-09,Late payments to own sub-suppliers reported
+RE-0081,SUP-003,QUALITY,CRITICAL,2026-03-11,Customer escape: non-conforming part found in assembly
+RE-0082,SUP-015,FINANCIAL,MEDIUM,2026-03-11,Late payments to own sub-suppliers reported
+RE-0083,SUP-005,FINANCIAL,LOW,2026-03-12,Late payments to own sub-suppliers reported
+RE-0084,SUP-019,DELIVERY,MEDIUM,2026-03-13,Repeated missed ship dates on open orders
+RE-0085,SUP-006,DELIVERY,Sev-1,2026-03-14,Capacity constraint delaying deliveries
+RE-0086,SUP-031,QUALITY,Sev-2,2026-03-15,Batch failed incoming inspection
+RE-0087,SUP-039,CAPACITY,LOW,2026-03-16,Key production line down for maintenance
+RE-0088,SUP-013,DELIVERY,LOW,2026-03-17,Capacity constraint delaying deliveries
+RE-0089,SUP-015,CYBER,LOW,2026-03-18,Ransomware incident disrupted ERP
+RE-0090,SUP-025,CYBER,LOW,2026-03-18,Phishing breach reported by supplier
+RE-0091,SUP-003,CAPACITY,MEDIUM,2026-03-21,Key production line down for maintenance
+RE-0092,SUP-005,GEOPOLITICAL,MEDIUM,2026-03-24,New export restriction affecting raw material
+RE-0093,SUP-010,CYBER,MEDIUM,2026-03-26,Ransomware incident disrupted ERP
+RE-0094,SUP-035,FINANCIAL,LOW,2026-03-26,Late payments to own sub-suppliers reported
+RE-0095,SUP-021,QUALITY,LOW,2026-03-27,Batch failed incoming inspection
+RE-0096,SUP-019,QUALITY,CRITICAL,2026-03-28,Customer escape: non-conforming part found in assembly
+RE-0097,SUP-040,FINANCIAL,LOW,2026-04-02,Late payments to own sub-suppliers reported
+RE-0098,SUP-010,FINANCIAL,MEDIUM,2026-04-03,Credit rating downgraded by agency
+RE-0099,SUP-003,DELIVERY,CRITICAL,2026-04-06,Capacity constraint delaying deliveries
+RE-0100,SUP-015,GEOPOLITICAL,MEDIUM,2026-04-06,New export restriction affecting raw material
+RE-0101,SUP-028,FINANCIAL,LOW,2026-04-06,Late payments to own sub-suppliers reported
+RE-0102,SUP-031,GEOPOLITICAL,CRITICAL,2026-04-07,Regional instability near main plant
+RE-0103,SUP-005,DELIVERY,MEDIUM,2026-04-08,Capacity constraint delaying deliveries
+RE-0104,SUP-037,GEOPOLITICAL,MEDIUM,2026-04-09,Regional instability near main plant
+RE-0105,SUP-018,GEOPOLITICAL,LOW,2026-04-13,New export restriction affecting raw material
+RE-0106,SUP-022,QUALITY,LOW,2026-04-14,Customer escape: non-conforming part found in assembly
+RE-0107,SUP-019,DELIVERY,MEDIUM,2026-04-15,Capacity constraint delaying deliveries
+RE-0108,SUP-014,QUALITY,LOW,2026-04-16,Batch failed incoming inspection
+RE-0109,SUP-007,FINANCIAL,MEDIUM,2026-04-17,Late payments to own sub-suppliers reported
+RE-0110,SUP-012,DELIVERY,MEDIUM,2026-04-17,Capacity constraint delaying deliveries
+RE-0111,SUP-005,FINANCIAL,LOW,2026-04-21,Late payments to own sub-suppliers reported
+RE-0112,SUP-031,QUALITY,MEDIUM,2026-04-21,Customer escape: non-conforming part found in assembly
+RE-0113,SUP-019,CYBER,CRITICAL,2026-04-22,Phishing breach reported by supplier
+RE-0114,SUP-034,FINANCIAL,MEDIUM,2026-04-24,Credit rating downgraded by agency
+RE-0115,SUP-028,DELIVERY,MEDIUM,2026-04-25,Repeated missed ship dates on open orders
+RE-0116,SUP-004,QUALITY,LOW,2026-04-26,Customer escape: non-conforming part found in assembly
+RE-0117,SUP-037,CAPACITY,LOW,2026-04-26,Loss of skilled labour at main site
+RE-0118,SUP-003,CAPACITY,MEDIUM,2026-04-27,Loss of skilled labour at main site
+RE-0119,SUP-012,CYBER,CRITICAL,2026-04-28,Phishing breach reported by supplier
+RE-0120,SUP-022,DELIVERY,MEDIUM,2026-04-28,Repeated missed ship dates on open orders
+RE-0121,SUP-004,CYBER,LOW,2026-05-01,Ransomware incident disrupted ERP
+RE-0122,SUP-012,CAPACITY,MEDIUM,2026-05-02,Key production line down for maintenance
+RE-0123,SUP-037,CYBER,MEDIUM,2026-05-02,Ransomware incident disrupted ERP
+RE-0124,SUP-019,FINANCIAL,CRITICAL,2026-05-03,Late payments to own sub-suppliers reported
+RE-0125,SUP-035,GEOPOLITICAL,LOW,2026-05-03,New export restriction affecting raw material
+RE-0126,SUP-003,CAPACITY,CRITICAL,2026-05-05,Loss of skilled labour at main site
+RE-0127,SUP-031,FINANCIAL,CRITICAL,2026-05-05,Late payments to own sub-suppliers reported
+RE-0128,SUP-007,DELIVERY,MEDIUM,2026-05-06,Capacity constraint delaying deliveries
+RE-0129,SUP-012,CAPACITY,CRITICAL,2026-05-07,Key production line down for maintenance
+RE-0130,SUP-010,CYBER,MEDIUM,2026-05-12,Ransomware incident disrupted ERP
+RE-0131,SUP-019,FINANCIAL,MEDIUM,2026-05-12,Late payments to own sub-suppliers reported
+RE-0132,SUP-022,CYBER,MEDIUM,2026-05-13,Phishing breach reported by supplier
+RE-0133,SUP-028,DELIVERY,MEDIUM,2026-05-16,Repeated missed ship dates on open orders
+RE-0134,SUP-034,FINANCIAL,MEDIUM,2026-05-16,Credit rating downgraded by agency
+RE-0135,SUP-005,FINANCIAL,MEDIUM,2026-05-18,Late payments to own sub-suppliers reported
+RE-0136,SUP-017,CAPACITY,LOW,2026-05-18,Key production line down for maintenance
+RE-0137,SUP-031,QUALITY,MEDIUM,2026-05-20,Batch failed incoming inspection
+RE-0138,SUP-028,GEOPOLITICAL,LOW,2026-05-22,Regional instability near main plant
+RE-0139,SUP-015,DELIVERY,MEDIUM,2026-05-23,Capacity constraint delaying deliveries
+RE-0140,SUP-034,QUALITY,LOW,2026-05-23,Batch failed incoming inspection
+RE-0141,SUP-036,QUALITY,LOW,2026-05-23,Customer escape: non-conforming part found in assembly
+RE-0142,SUP-037,QUALITY,LOW,2026-05-26,Batch failed incoming inspection
+RE-0143,SUP-003,FINANCIAL,MEDIUM,2026-05-27,Credit rating downgraded by agency
+RE-0144,SUP-031,FINANCIAL,MEDIUM,2026-06-02,Credit rating downgraded by agency
+RE-0145,SUP-034,CYBER,MEDIUM,2026-06-02,Phishing breach reported by supplier
+RE-0146,SUP-037,FINANCIAL,MEDIUM,2026-06-03,Credit rating downgraded by agency
+RE-0147,SUP-022,GEOPOLITICAL,LOW,2026-06-05,New export restriction affecting raw material
+RE-0148,SUP-022,CAPACITY,MEDIUM,2026-06-07,Key production line down for maintenance
+RE-0149,SUP-028,FINANCIAL,LOW,2026-06-10,Late payments to own sub-suppliers reported
+RE-0150,SUP-005,DELIVERY,MEDIUM,2026-06-13,Repeated missed ship dates on open orders
+RE-0151,SUP-015,DELIVERY,MEDIUM,2026-06-14,Repeated missed ship dates on open orders
+RE-0152,SUP-008,FINANCIAL,LOW,2026-06-15,Late payments to own sub-suppliers reported
+RE-0153,SUP-034,FINANCIAL,LOW,2026-06-15,Credit rating downgraded by agency
+RE-0154,SUP-037,CYBER,LOW,2026-06-15,Phishing breach reported by supplier
+RE-0155,SUP-007,DELIVERY,HIGH,2026-06-16,Repeated missed ship dates on open orders
+RE-0156,SUP-028,QUALITY,MEDIUM,2026-06-17,Customer escape: non-conforming part found in assembly
+RE-0157,SUP-020,CYBER,LOW,2026-06-19,Phishing breach reported by supplier
+RE-0158,SUP-003,QUALITY,CRITICAL,2026-06-22,Customer escape: non-conforming part found in assembly
+RE-0159,SUP-031,GEOPOLITICAL,CRITICAL,2026-06-23,Regional instability near main plant
+RE-0160,SUP-035,FINANCIAL,LOW,2026-06-23,Late payments to own sub-suppliers reported
+RE-0161,SUP-005,FINANCIAL,LOW,2026-06-24,Late payments to own sub-suppliers reported
+RE-0162,SUP-010,GEOPOLITICAL,MEDIUM,2026-06-24,New export restriction affecting raw material
+RE-0163,SUP-012,CAPACITY,CRITICAL,2026-06-24,Key production line down for maintenance
+RE-0164,SUP-012,GEOPOLITICAL,MEDIUM,2026-06-24,Regional instability near main plant
+RE-0165,SUP-003,QUALITY,MEDIUM,2026-06-25,Batch failed incoming inspection
+RE-0166,SUP-019,DELIVERY,MEDIUM,2026-06-25,Capacity constraint delaying deliveries
+RE-0167,SUP-019,GEOPOLITICAL,CRITICAL,2026-06-28,New export restriction affecting raw material
+RE-0168,SUP-031,GEOPOLITICAL,MEDIUM,2026-07-01,Regional instability near main plant
+RE-0169,SUP-010,GEOPOLITICAL,MEDIUM,2026-07-02,New export restriction affecting raw material
+RE-0170,SUP-029,CAPACITY,LOW,2026-07-03,Key production line down for maintenance
+RE-0171,SUP-019,CAPACITY,MEDIUM,2026-07-04,Loss of skilled labour at main site
+RE-0172,SUP-007,FINANCIAL,Sev-3,2026-07-07,Credit rating downgraded by agency
+RE-0173,SUP-015,DELIVERY,LOW,2026-07-07,Capacity constraint delaying deliveries
+RE-0174,SUP-011,CAPACITY,LOW,2026-07-09,Key production line down for maintenance
+RE-0175,SUP-015,QUALITY,MEDIUM,2026-07-12,Customer escape: non-conforming part found in assembly
+RE-0176,SUP-036,DELIVERY,low,2026-07-12,Capacity constraint delaying deliveries
+RE-0177,SUP-012,DELIVERY,MEDIUM,2026-07-17,Capacity constraint delaying deliveries
+RE-0178,SUP-025,GEOPOLITICAL,LOW,2026-07-17,Regional instability near main plant
+RE-0179,SUP-028,DELIVERY,MEDIUM,2026-07-17,Repeated missed ship dates on open orders
+RE-0180,SUP-028,FINANCIAL,LOW,2026-07-18,Late payments to own sub-suppliers reported
+RE-0181,SUP-010,DELIVERY,LOW,2026-07-19,Repeated missed ship dates on open orders
+RE-0182,SUP-019,CAPACITY,CRITICAL,2026-07-19,Key production line down for maintenance
+RE-0183,SUP-031,FINANCIAL,CRITICAL,2026-07-19,Late payments to own sub-suppliers reported
+RE-0184,SUP-003,QUALITY,MEDIUM,2026-07-20,Batch failed incoming inspection
+RE-0185,SUP-005,CYBER,MEDIUM,2026-07-20,Ransomware incident disrupted ERP
+RE-0186,SUP-012,GEOPOLITICAL,CRITICAL,2026-07-20,Regional instability near main plant
+RE-0187,SUP-021,QUALITY,Sev-1,2026-07-22,Batch failed incoming inspection
+RE-0188,SUP-037,CYBER,MEDIUM,2026-07-22,Phishing breach reported by supplier
+RE-0189,SUP-003,FINANCIAL,CRITICAL,2026-07-24,Credit rating downgraded by agency
+RE-0190,SUP-037,QUALITY,Sev-1,2026-07-25,Batch failed incoming inspection
+RE-0191,SUP-022,DELIVERY,MEDIUM,2026-07-27,Capacity constraint delaying deliveries
+RE-0192,SUP-034,FINANCIAL,MEDIUM,2026-07-27,Credit rating downgraded by agency
+RE-0193,SUP-023,GEOPOLITICAL,LOW,2026-07-28,New export restriction affecting raw material
+RE-0194,SUP-003,DELIVERY,CRITICAL,2026-08-01,Capacity constraint delaying deliveries
+RE-0195,SUP-011,QUALITY,LOW,2026-08-02,Customer escape: non-conforming part found in assembly
+RE-0196,SUP-015,QUALITY,LOW,2026-08-03,Customer escape: non-conforming part found in assembly
+RE-0197,SUP-022,FINANCIAL,LOW,2026-08-03,Credit rating downgraded by agency
+RE-0198,SUP-032,CYBER,LOW,2026-08-03,Phishing breach reported by supplier
+RE-0199,SUP-005,CAPACITY,MEDIUM,2026-08-05,Loss of skilled labour at main site
+RE-0200,SUP-022,CYBER,MEDIUM,2026-08-05,Ransomware incident disrupted ERP
+RE-0201,SUP-010,QUALITY,MEDIUM,2026-08-06,Batch failed incoming inspection
+RE-0202,SUP-036,QUALITY,LOW,2026-08-07,Batch failed incoming inspection
+RE-0203,SUP-037,FINANCIAL,MEDIUM,2026-08-08,Late payments to own sub-suppliers reported
+RE-0204,SUP-010,GEOPOLITICAL,LOW,2026-08-10,Regional instability near main plant
+RE-0205,SUP-037,QUALITY,LOW,2026-08-13,Batch failed incoming inspection
+RE-0206,SUP-007,FINANCIAL,HIGH,2026-08-14,Credit rating downgraded by agency
+RE-0207,SUP-007,DELIVERY,LOW,2026-08-14,Repeated missed ship dates on open orders
+RE-0208,SUP-008,QUALITY,LOW,2026-08-17,Customer escape: non-conforming part found in assembly
+RE-0209,SUP-019,DELIVERY,MEDIUM,2026-08-18,Repeated missed ship dates on open orders
+RE-0210,SUP-005,DELIVERY,LOW,2026-08-20,Capacity constraint delaying deliveries
+RE-0211,SUP-012,QUALITY,CRITICAL,2026-08-20,Customer escape: non-conforming part found in assembly
+RE-0212,SUP-027,FINANCIAL,LOW,2026-08-20,Credit rating downgraded by agency
+RE-0213,SUP-028,GEOPOLITICAL,Sev-2,2026-08-20,Regional instability near main plant
+RE-0214,SUP-016,DELIVERY,LOW,2026-08-21,Repeated missed ship dates on open orders
+RE-0215,SUP-031,QUALITY,CRITICAL,2026-08-21,Batch failed incoming inspection
+RE-0216,SUP-031,FINANCIAL,MEDIUM,2026-08-22,Late payments to own sub-suppliers reported
+RE-0217,SUP-012,CAPACITY,MEDIUM,2026-08-24,Loss of skilled labour at main site
+RE-0218,SUP-003,CYBER,MEDIUM,2026-08-26,Ransomware incident disrupted ERP
+RE-0219,SUP-015,DELIVERY,MEDIUM,2026-08-26,Repeated missed ship dates on open orders
+RE-0220,SUP-019,CYBER,CRITICAL,2026-08-26,Ransomware incident disrupted ERP
+RE-0221,SUP-034,CAPACITY,MEDIUM,2026-08-26,Key production line down for maintenance
+RE-0222,SUP-034,FINANCIAL,LOW,2026-08-26,Credit rating downgraded by agency
+RE-0223,SUP-022,QUALITY,LOW,2026-09-03,Batch failed incoming inspection
+RE-0224,SUP-034,DELIVERY,Sev-1,2026-09-04,Repeated missed ship dates on open orders
+RE-0225,SUP-031,DELIVERY,CRITICAL,2026-09-05,Capacity constraint delaying deliveries
+RE-0226,SUP-037,GEOPOLITICAL,LOW,2026-09-05,New export restriction affecting raw material
+RE-0227,SUP-007,FINANCIAL,LOW,2026-09-06,Late payments to own sub-suppliers reported
+RE-0228,SUP-005,QUALITY,MEDIUM,2026-09-07,Batch failed incoming inspection
+RE-0229,SUP-012,CAPACITY,MEDIUM,2026-09-08,Loss of skilled labour at main site
+RE-0230,SUP-010,GEOPOLITICAL,Sev-2,2026-09-10,New export restriction affecting raw material
+RE-0231,SUP-003,FINANCIAL,MEDIUM,2026-09-11,Credit rating downgraded by agency
+RE-0232,SUP-003,DELIVERY,CRITICAL,2026-09-15,Capacity constraint delaying deliveries
+RE-0233,SUP-037,CAPACITY,MEDIUM,2026-09-16,Key production line down for maintenance
+RE-0234,SUP-015,GEOPOLITICAL,Med,2026-09-17,New export restriction affecting raw material
+RE-0235,SUP-005,CAPACITY,LOW,2026-09-18,Key production line down for maintenance
+RE-0236,SUP-019,DELIVERY,CRITICAL,2026-09-18,Capacity constraint delaying deliveries
+RE-0237,SUP-019,GEOPOLITICAL,MEDIUM,2026-09-19,Regional instability near main plant
+RE-0238,SUP-031,GEOPOLITICAL,MEDIUM,2026-09-19,New export restriction affecting raw material
+RE-0239,SUP-028,DELIVERY,LOW,2026-09-21,Capacity constraint delaying deliveries
+RE-0240,SUP-011,FINANCIAL,LOW,2026-09-22,Late payments to own sub-suppliers reported
+RE-0241,SUP-022,GEOPOLITICAL,MEDIUM,2026-09-22,Regional instability near main plant
+RE-0242,SUP-034,CYBER,Sev-2,2026-09-22,Phishing breach reported by supplier
+RE-0243,SUP-007,FINANCIAL,HIGH,2026-09-25,Credit rating downgraded by agency
+RE-0244,SUP-012,GEOPOLITICAL,CRITICAL,2026-09-26,New export restriction affecting raw material
+RE-0245,SUP-028,DELIVERY,MEDIUM,2026-09-26,Repeated missed ship dates on open orders
+RE-0246,SUP-012,QUALITY,CRITICAL,2026-10-01,Batch failed incoming inspection
+RE-0247,SUP-015,DELIVERY,LOW,2026-10-05,Repeated missed ship dates on open orders
+RE-0248,SUP-019,CAPACITY,MEDIUM,2026-10-06,Loss of skilled labour at main site
+RE-0249,SUP-020,GEOPOLITICAL,LOW,2026-10-06,Regional instability near main plant
+RE-0250,SUP-034,CAPACITY,LOW,2026-10-06,Loss of skilled labour at main site
+RE-0251,SUP-037,GEOPOLITICAL,MEDIUM,2026-10-06,Regional instability near main plant
+RE-0252,SUP-010,QUALITY,MEDIUM,2026-10-07,Batch failed incoming inspection
+RE-0253,SUP-007,DELIVERY,MEDIUM,2026-10-08,Capacity constraint delaying deliveries
+RE-0254,SUP-031,GEOPOLITICAL,MEDIUM,2026-10-14,Regional instability near main plant
+RE-0255,SUP-012,FINANCIAL,MEDIUM,2026-10-15,Credit rating downgraded by agency
+RE-0256,SUP-008,GEOPOLITICAL,LOW,2026-10-17,New export restriction affecting raw material
+RE-0257,SUP-003,CYBER,CRITICAL,2026-10-18,Ransomware incident disrupted ERP
+RE-0258,SUP-003,QUALITY,MEDIUM,2026-10-18,Customer escape: non-conforming part found in assembly
+RE-0259,SUP-019,QUALITY,CRITICAL,2026-10-20,Batch failed incoming inspection
+RE-0260,SUP-028,CYBER,Sev-1,2026-10-22,Ransomware incident disrupted ERP
+RE-0261,SUP-005,DELIVERY,MEDIUM,2026-10-23,Repeated missed ship dates on open orders
+RE-0262,SUP-007,DELIVERY,HIGH,2026-10-23,Capacity constraint delaying deliveries
+RE-0263,SUP-031,CAPACITY,CRITICAL,2026-10-23,Loss of skilled labour at main site
+RE-0264,SUP-015,GEOPOLITICAL,MEDIUM,2026-10-24,Regional instability near main plant
+RE-0265,SUP-028,CYBER,Sev-2,2026-10-24,Ransomware incident disrupted ERP
+RE-0266,SUP-010,CAPACITY,low,2026-10-25,Loss of skilled labour at main site
+RE-0267,SUP-034,QUALITY,MEDIUM,2026-10-25,Batch failed incoming inspection
+RE-0268,SUP-022,GEOPOLITICAL,MEDIUM,2026-10-28,Regional instability near main plant
+RE-0269,SUP-005,DELIVERY,LOW,2026-11-03,Repeated missed ship dates on open orders
+RE-0270,SUP-019,GEOPOLITICAL,Sev-4,2026-11-03,Regional instability near main plant
+RE-0271,SUP-024,CAPACITY,LOW,2026-11-03,Key production line down for maintenance
+RE-0272,SUP-009,CAPACITY,low,2026-11-04,Key production line down for maintenance
+RE-0273,SUP-034,DELIVERY,MEDIUM,2026-11-05,Capacity constraint delaying deliveries
+RE-0274,SUP-031,CAPACITY,MEDIUM,2026-11-08,Key production line down for maintenance
+RE-0275,SUP-040,GEOPOLITICAL,LOW,2026-11-08,New export restriction affecting raw material
+RE-0276,SUP-001,GEOPOLITICAL,LOW,2026-11-10,Regional instability near main plant
+RE-0277,SUP-037,CYBER,LOW,2026-11-12,Phishing breach reported by supplier
+RE-0278,SUP-004,CYBER,LOW,2026-11-13,Ransomware incident disrupted ERP
+RE-0279,SUP-011,FINANCIAL,Sev-1,2026-11-14,Credit rating downgraded by agency
+RE-0280,SUP-012,CAPACITY,MEDIUM,2026-11-14,Loss of skilled labour at main site
+RE-0281,SUP-003,CAPACITY,CRITICAL,2026-11-16,Key production line down for maintenance
+RE-0282,SUP-022,CYBER,MEDIUM,2026-11-20,Phishing breach reported by supplier
+RE-0283,SUP-005,QUALITY,MEDIUM,2026-11-21,Batch failed incoming inspection
+RE-0284,SUP-015,CAPACITY,MEDIUM,2026-11-22,Key production line down for maintenance
+RE-0285,SUP-003,CYBER,MEDIUM,2026-11-23,Ransomware incident disrupted ERP
+RE-0286,SUP-028,CYBER,MEDIUM,2026-11-23,Ransomware incident disrupted ERP
+RE-0287,SUP-034,QUALITY,LOW,2026-11-23,Customer escape: non-conforming part found in assembly
+RE-0288,SUP-007,DELIVERY,MEDIUM,2026-11-24,Capacity constraint delaying deliveries
+RE-0289,SUP-033,FINANCIAL,LOW,2026-11-24,Credit rating downgraded by agency
+RE-0290,SUP-037,GEOPOLITICAL,MEDIUM,2026-11-24,New export restriction affecting raw material
+RE-0291,SUP-007,DELIVERY,Sev-3,2026-11-25,Repeated missed ship dates on open orders
+RE-0292,SUP-031,CYBER,CRITICAL,2026-11-25,Ransomware incident disrupted ERP
+RE-0293,SUP-032,GEOPOLITICAL,LOW,2026-11-25,Regional instability near main plant
+RE-0294,SUP-010,CAPACITY,LOW,2026-11-26,Key production line down for maintenance
+RE-0295,SUP-019,QUALITY,MEDIUM,2026-11-27,Customer escape: non-conforming part found in assembly
+RE-0296,SUP-010,GEOPOLITICAL,MEDIUM,2026-11-28,Regional instability near main plant
+RE-0297,SUP-012,CYBER,CRITICAL,2026-11-28,Ransomware incident disrupted ERP
+RE-0298,SUP-777,GEOPOLITICAL,LOW,2025-12-06,New export restriction affecting raw material

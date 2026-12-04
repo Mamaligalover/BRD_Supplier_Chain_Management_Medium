@@ -1,0 +1,43 @@
+SUPPLIER_ID,SUPPLIER_NAME,TIER,REGION,COUNTRY,CATEGORY,QUALIFICATION_STATUS,ANNUAL_SPEND_USD
+SUP-001,Aero Aerospace,1,North America,USA,Avionics,QUALIFIED,9316824.16
+SUP-002,Vector Structures,1,north america,Canada,Aerostructures,QUALIFIED,1755415.84
+SUP-003,Orion Components,1,North America,Mexico,Engines & Propulsion,PROBATION,24279739.8
+SUP-004,Orion Avionics,1,EMEA,Morocco,Landing Gear,QUALIFIED,9207404.57
+SUP-005,Stratos Dynamics,1,Middle East & Africa,Israel,Hydraulics,QUALIFIED,28076506.1
+SUP-006,Stratos Systems,1,APAC,South Korea,Electrical & Wiring,QUALIFIED,38309916.35
+SUP-007,Meridian Precision,1,Asia-Pacific,Singapore,Avionics,QUALIFIED,4320296.88
+SUP-008,Vantage Avionics,1,Asia-Pacific,Japan,Aerostructures,QUALIFIED,38938072.68
+SUP-009,Vector Avionics,1,Latin America,Chile,Engines & Propulsion,QUALIFIED,33261484.24
+SUP-010,  Zenith Structures ,1,Middle East & Africa,Israel,Landing Gear,QUALIFIED,28330587.53
+SUP-011,Falcon Aerospace,1,North America,USA,Hydraulics,QUALIFIED,34285049.98
+SUP-012,Corvid Aerospace,1,North America,Canada,Electrical & Wiring,PROBATION,25609535.55
+SUP-013,Nimbus Technologies,1,Asia-Pacific,India,Avionics,QUALIFIED,8775527.72
+SUP-014,Nimbus Avionics,1,Asia-Pacific,South Korea,Aerostructures,QUALIFIED,6954398.5
+SUP-015,  Stratos Avionics ,1,Latin America,Brazil,Engines & Propulsion,QUALIFIED,27542262.91
+SUP-016,Falcon Dynamics,1,North America,Canada,Landing Gear,QUALIFIED,16346009.09
+SUP-017,Orion Structures,1,North America,Mexico,Hydraulics,QUALIFIED,12929776.29
+SUP-018,Corvid Manufacturing,1,Latin America,Brazil,Electrical & Wiring,QUALIFIED,10962766.58
+SUP-019,Stratos Structures,1,Europe,Italy,Avionics,PROBATION,35964003.9
+SUP-020,Zenith Components,1,Latin America,Brazil,Aerostructures,QUALIFIED,20626288.6
+SUP-021,Titan Precision,1,North America,USA,Engines & Propulsion,QUALIFIED,25284118.65
+SUP-022,Vector Industries,1,Latin America,Chile,Landing Gear,QUALIFIED,24037592.92
+SUP-023,Aero Precision,1,Latin America,Argentina,Hydraulics,QUALIFIED,35449143.78
+SUP-024,Quantum Precision,1,Asia-Pacific,India,Electrical & Wiring,CONDITIONAL,17673227.4
+SUP-025,Meridian Aerospace,1,Latin America,Argentina,Avionics,QUALIFIED,20552683.84
+SUP-026,Apex Technologies,2,Europe,France,Aerostructures,QUALIFIED,
+SUP-027,Aero Structures,2,Middle East & Africa,South Africa,Engines & Propulsion,QUALIFIED,
+SUP-028,  Zenith Aerospace ,2,Latin America,Brazil,Landing Gear,QUALIFIED,
+SUP-029,Falcon Structures,2,North America,USA,Hydraulics,QUALIFIED,
+SUP-030,Kestrel Precision,2,North America,Mexico,Electrical & Wiring,QUALIFIED,
+SUP-031,Apex Manufacturing,2,Europe,Spain,Avionics,PROBATION,
+SUP-032,Polaris Components,2,Europe,Spain,Aerostructures,QUALIFIED,
+SUP-033,Helix Industries,2,Europe,United Kingdom,Engines & Propulsion,QUALIFIED,
+SUP-034,Vantage Precision,2,Latin America,Brazil,Landing Gear,QUALIFIED,
+SUP-035,Vector Technologies,2,Europe,Germany,Hydraulics,QUALIFIED,
+SUP-036,Vector Dynamics,2,Middle East & Africa,Israel,Electrical & Wiring,QUALIFIED,
+SUP-037,Titan Technologies,2,North America,USA,Avionics,QUALIFIED,
+SUP-038,Kestrel Components,2,Middle East & Africa,Israel,Aerostructures,QUALIFIED,
+SUP-039,Kestrel Industries,2,Middle East & Africa,Israel,Engines & Propulsion,QUALIFIED,
+SUP-040,Meridian Industries,2,North America,Canada,Landing Gear,DISQUALIFIED,
+SUP-036,Vector Dynamics,2,Middle East & Africa,Israel,Electrical & Wiring,QUALIFIED,
+SUP-001,Aero Aerospace,1,North America,USA,Avionics,QUALIFIED,9316824.16

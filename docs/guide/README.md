@@ -15,7 +15,7 @@ write it yourself; ask for help when stuck (paste the error and the code).
 | # | File | Phase (BRD §10) | Priority |
 |---|---|---|---|
 | 01 | [01-setup.md](01-setup.md) | Foundation | — |
-| 02 | [02-raw-data.md](02-raw-data.md) | Foundation | Must |
+| 02 | [02-raw-data.md](02-raw-data.md) + line-by-line code: [02a-generator-walkthrough.md](02a-generator-walkthrough.md) | Foundation | Must |
 | 03 | [03-bronze-silver.md](03-bronze-silver.md) | Foundation | Must |
 | 04 | [04-gold-and-risk-model.md](04-gold-and-risk-model.md) | Foundation | Must |
 | 05 | [05-ontology.md](05-ontology.md) | Foundation | Must |
